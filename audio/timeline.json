@@ -1,0 +1,307 @@
+[
+ {
+  "id": "s_intro",
+  "no": 0,
+  "t0": 0,
+  "dur": 5.8
+ },
+ {
+  "id": "s00_thermal",
+  "no": 1,
+  "t0": 5.8,
+  "dur": 12,
+  "sit": 6,
+  "tr": "scan"
+ },
+ {
+  "id": "s_egypt",
+  "no": 2,
+  "t0": 17.8,
+  "dur": 5,
+  "sit": 1.8,
+  "arr": 1.8,
+  "tr": "iris"
+ },
+ {
+  "id": "s_roman",
+  "no": 3,
+  "t0": 22.8,
+  "dur": 6,
+  "sit": 1.6,
+  "arr": 1.6,
+  "tr": "mosaic"
+ },
+ {
+  "id": "s_type",
+  "no": 4,
+  "t0": 28.8,
+  "dur": 6,
+  "sit": 1.8,
+  "arr": 1.8,
+  "tr": "iris"
+ },
+ {
+  "id": "s_medieval",
+  "no": 5,
+  "t0": 34.8,
+  "dur": 5,
+  "sit": 1.6,
+  "arr": 1.6,
+  "tr": "iris"
+ },
+ {
+  "id": "s02_glass",
+  "no": 6,
+  "t0": 39.8,
+  "dur": 5,
+  "sit": 1.6,
+  "arr": 1.6,
+  "tr": "flash"
+ },
+ {
+  "id": "s_suzhou",
+  "no": 7,
+  "t0": 44.8,
+  "dur": 5,
+  "sit": 1.8,
+  "arr": 1.8,
+  "tr": "iris"
+ },
+ {
+  "id": "s_vermeer",
+  "no": 8,
+  "t0": 49.8,
+  "dur": 6,
+  "sit": 2,
+  "arr": 2,
+  "tr": "iris"
+ },
+ {
+  "id": "s01_ukiyoe",
+  "no": 9,
+  "t0": 55.8,
+  "dur": 5,
+  "sit": 2.4,
+  "arr": 2.2,
+  "tr": "doors"
+ },
+ {
+  "id": "s03_mondrian",
+  "no": 10,
+  "t0": 60.8,
+  "dur": 5,
+  "sit": 2.2,
+  "arr": 2.2,
+  "tr": "roll"
+ },
+ {
+  "id": "s_warhol",
+  "no": 11,
+  "t0": 65.8,
+  "dur": 5,
+  "sit": 1.6,
+  "arr": 1.6,
+  "tr": "morph"
+ },
+ {
+  "id": "s04_manga",
+  "no": 12,
+  "t0": 70.8,
+  "dur": 5,
+  "sit": 0.8,
+  "arr": 0.8,
+  "tr": "shatter"
+ },
+ {
+  "id": "s_jigsaw",
+  "no": 13,
+  "t0": 75.8,
+  "dur": 6,
+  "sit": 2.4,
+  "arr": 2.4,
+  "tr": "iris"
+ },
+ {
+  "id": "s_crossword",
+  "no": 14,
+  "t0": 81.8,
+  "dur": 6,
+  "sit": 1.6,
+  "arr": 1.6,
+  "tr": "cells"
+ },
+ {
+  "id": "s_ice",
+  "no": 15,
+  "t0": 87.8,
+  "dur": 6.5,
+  "sit": 1.5,
+  "arr": 1.3,
+  "tr": "iris"
+ },
+ {
+  "id": "s_tetris",
+  "no": 16,
+  "t0": 94.3,
+  "dur": 5,
+  "sit": 2,
+  "arr": 0.3,
+  "tr": "pixel"
+ },
+ {
+  "id": "s05_pixel",
+  "no": 17,
+  "t0": 99.3,
+  "dur": 5,
+  "sit": 3,
+  "arr": 0.6,
+  "tr": "iris"
+ },
+ {
+  "id": "s_mine",
+  "no": 18,
+  "t0": 104.3,
+  "dur": 4,
+  "sit": 1.6,
+  "arr": 1.1,
+  "tr": "iris"
+ },
+ {
+  "id": "s08_crt",
+  "no": 19,
+  "t0": 108.3,
+  "dur": 4,
+  "sit": 1.6,
+  "arr": 1.6,
+  "tr": "crt"
+ },
+ {
+  "id": "s06_sheet",
+  "no": 20,
+  "t0": 112.3,
+  "dur": 4,
+  "sit": 0.8,
+  "arr": 0.8,
+  "tr": "iris"
+ },
+ {
+  "id": "s07_metro",
+  "no": 21,
+  "t0": 116.3,
+  "dur": 4,
+  "sit": 0.8,
+  "arr": 0.8,
+  "tr": "iris"
+ },
+ {
+  "id": "s09_manual",
+  "no": 22,
+  "t0": 120.3,
+  "dur": 6,
+  "sit": 1.6,
+  "arr": 1.6,
+  "tr": "iris"
+ },
+ {
+  "id": "s_zoom",
+  "no": 23,
+  "t0": 126.3,
+  "dur": 6,
+  "sit": 1.2,
+  "arr": 1.2,
+  "tr": "morph"
+ },
+ {
+  "id": "s_captcha",
+  "no": 24,
+  "t0": 132.3,
+  "dur": 7,
+  "sit": 1.5,
+  "arr": 1.4,
+  "tr": "iris"
+ },
+ {
+  "id": "s10_xray",
+  "no": 25,
+  "t0": 139.3,
+  "dur": 6,
+  "sit": 2.3,
+  "arr": 0.7,
+  "tr": "iris"
+ },
+ {
+  "id": "s_tilt",
+  "no": 26,
+  "t0": 145.3,
+  "dur": 6,
+  "sit": 2.2,
+  "arr": 2.2,
+  "tr": "out"
+ },
+ {
+  "id": "s11_sat",
+  "no": 27,
+  "t0": 151.3,
+  "dur": 6,
+  "sit": 2.6,
+  "arr": 1,
+  "tr": "out"
+ },
+ {
+  "id": "s_film",
+  "no": 28,
+  "t0": 157.3,
+  "dur": 6,
+  "sit": 2.4,
+  "arr": 2.4,
+  "tr": "morph"
+ },
+ {
+  "id": "s12_card",
+  "no": 29,
+  "t0": 163.3,
+  "dur": 6,
+  "sit": 3.2,
+  "arr": 3.2,
+  "tr": "dissolve"
+ },
+ {
+  "id": "s13_sub",
+  "no": 30,
+  "t0": 169.3,
+  "dur": 6,
+  "sit": 1.6,
+  "arr": 1.6
+ },
+ {
+  "id": "s_danmaku",
+  "no": 31,
+  "t0": 175.3,
+  "dur": 7,
+  "sit": 2.9,
+  "tr": "dissolve"
+ },
+ {
+  "id": "s14_bar",
+  "no": 32,
+  "t0": 182.3,
+  "dur": 8,
+  "sit": 3,
+  "arr": 2.95,
+  "tr": "stamp"
+ },
+ {
+  "id": "s15_seal",
+  "no": 33,
+  "t0": 190.3,
+  "dur": 16,
+  "sit": 10.6,
+  "tr": "slow"
+ },
+ {
+  "id": "s16_end",
+  "no": 34,
+  "t0": 206.3,
+  "dur": 17.5
+ }
+]

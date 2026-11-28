@@ -1,0 +1,1 @@
+node tools/shot.mjs out/sbq/f.png s00_thermal 9 s_egypt 3.5 s_roman 3.5 s_medieval 3.5 s02_glass 4.0 s01_ukiyoe 4.0 s_vermeer 3.5 s03_mondrian 4.0 s_warhol 3.5 s04_manga 3.0 s05_pixel 3.2 s06_sheet 3.5 s07_metro 3.5 s08_crt 3.0 s09_manual 3.5 s_crossword 3.5 s_zoom 3.5 s10_xray 3.5 s11_sat 3.6 s12_card 4.5 s13_sub 3.5 s14_bar 6 s15_seal 13 s16_end 6 2>&1 | grep -v 404
